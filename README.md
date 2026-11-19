@@ -1,12 +1,8 @@
 # 🛡️ DeskWarden — Advanced Application Locker for Windows
 
-[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/13500/badge)](https://www.bestpractices.dev/projects/13500)
-
 ![DeskWarden Logo](https://github.com/user-attachments/assets/db1db07c-080c-440a-acd7-feea60f4e218)
 
-**🌐 [Official Website](https://deskwarden.netlify.app)  ·  💻 [Official GitHub](https://github.com/muntasir018/DeskWarden)**
-
-> Copyright © 2026 Tahasinur Rahman Muntasir. Licensed under the [MIT License](LICENSE).
+> Copyright © 2026 Tahasinur Rahman Muntasir. [Proprietary License — All Rights Reserved](LICENSE).
 
 > **Your PC. Your rules.**
 > Lock any app or software with a password — just like your phone, but for Windows.
@@ -15,7 +11,15 @@ DeskWarden is an advanced Windows application locker that runs silently in the b
 
 No subscriptions. No account. No cloud. Just install, configure, and you're protected.
 
+> ℹ️ **Repository Notice**
+>
+> The source code published in this repository is provided for transparency and security auditing purposes.
+>
+> Official production releases are distributed through GitHub Releases and contain newer features, improvements, bug fixes, and security enhancements beyond those available in the publicly accessible repository source code.
+>
+> The repository source code should be considered a reference implementation and may not reflect the latest functionality available in official production releases.
 
+---
 
 ## 🎨 UI & Experience
 
@@ -29,7 +33,10 @@ This is what security software should look like.
 ## 📸 Interface Preview
 
 ### Control Panel
-![Control Panel](https://github.com/user-attachments/assets/573296fe-c752-4c7e-8792-a75e9f39b6ef)
+![Control Panel](https://github.com/user-attachments/assets/b95e35d0-9a7e-4145-9d93-d6114c8c75fa)
+
+### 1-Click App Picker
+![1-Click App Picker](https://github.com/user-attachments/assets/0e655a01-ee7a-4dd8-88cb-9160d22a1409)
 
 ### Password Protection
 ![Lock Screen](https://github.com/user-attachments/assets/01bc5722-cb09-4983-afde-c92c4b550150)
@@ -52,8 +59,8 @@ Windows does not provide a built-in per-application password lock for general de
 
 Multiple protection layers designed to resist unauthorized access, process termination, and common bypass attempts.
 
-- ✅ Free and open source
-- ✅ No technical knowledge needed — simple installer-based setup
+- ✅ Transparent, source-visible, and forkable on GitHub
+- ✅ 100% Standalone — zero external runtimes or Python installation required
 - ✅ Works with Windows applications and .exe files — including browsers, games, tools, and more
 - ✅ Lightweight — no Electron and no unnecessary background overhead
 
@@ -62,6 +69,8 @@ Multiple protection layers designed to resist unauthorized access, process termi
 ## ✨ What It Can Do
 
 - 🔒 **Lock any app with a password** — access is immediately restricted when a protected app is launched
+- 🛡️ **System Guard & Safe Mode** — safely lock File Explorer, Settings, Task Manager, Command Prompt, PowerShell, and more without affecting Windows stability
+- 📦 **Categorized 1-Click App Picker** — quickly find and lock software across **Installed**, **System Tools**, and **Running** tabs, or search by name
 - 🖥️ **Fullscreen lock screen** — clean, immersive, and designed to keep the protected application inaccessible until authentication.
 - 🔁 **Four lock modes** per app — full flexibility:
   - **Ask Always** — password required every single time
@@ -76,8 +85,8 @@ Multiple protection layers designed to resist unauthorized access, process termi
 - 🚫 **Wrong password protection** — failed authentication attempts are blocked and the protected application is terminated
 - 🔑 **Password Reset** — reset forgotten passwords using an Emergency Recovery Key or Email OTP
 - 🔍 **Live App Search Bar** — quickly find and filter through your protected applications
-- 🔐 **SHA-256 password hashing** — your password is never stored in plain text
-- ⏱️ **Brute-force protection** — authentication is temporarily locked after 3 consecutive failed attempts
+- 🔐 **PBKDF2 Salted Password Hashing** — your master password is never stored in plain text and is protected against brute-force extraction
+- ⏱️ **Brute-force protection** — authentication is temporarily locked after repeated failed attempts
 - 💾 **Encrypted Backup & Restore** — export and import your entire setup with AES-256-GCM `.deskwarden` containers
 - 🔄 **Update Manager** — checks for new versions with in-app release notes, visual update badges, and a direct download option.
 - 📋 **Security Log** — full history of every unlock, pause, resume, and failed attempt
@@ -89,27 +98,18 @@ Multiple protection layers designed to resist unauthorized access, process termi
 
 ## 📦 Installation
 
-> No Python knowledge required. The installer handles everything.
+> **100% Standalone.** No Python installation or technical knowledge required.
 
-1. Go to the [Releases](https://github.com/muntasir018/DeskWarden/releases) page and download the latest version
-2. Extract the zip file anywhere
-3. Right-click `install_deskwarden.bat` → **Run as administrator**
-4. Done — DeskWarden installs itself, creates shortcuts, and starts automatically
-
-**What the installer does behind the scenes:**
-- Detects and installs Python automatically if not found
-- Downloads and installs all required packages with a real-time progress bar
-- Copies everything to `C:\Program Files\DeskWarden`
-- Creates Desktop and Start Menu shortcuts
-- Registers itself to start on Windows login
-- Launches DeskWarden immediately
+1. Download **`DeskWarden-Setup-v1.4.0.exe`** from [Releases](https://github.com/muntasir018/DeskWarden/releases).
+2. Double-click the installer and complete the setup wizard.
+3. DeskWarden is installed securely to your system with Start Menu shortcuts, automatic startup, and full uninstaller registration in Windows Settings.
 
 ---
 
 ## 🚀 Getting Started
 
-1. After installation, **DeskWarden starts automatically and appears in your system tray** (bottom-right corner)
-2. Double-click the desktop shortcut or right-click the tray icon → **Control Panel**
+1. After installation, **DeskWarden starts automatically and appears in your system tray** (bottom-right corner).
+2. Double-click the desktop shortcut or right-click the tray icon → **Control Panel**.
 3. Set your master password and configure your emergency recovery options in the first-run setup wizard.
 
 ---
@@ -119,53 +119,43 @@ Multiple protection layers designed to resist unauthorized access, process termi
 Locking any software, browser, tool, or game on your PC takes just a few clicks:
 
 1. **Open Control Panel** — Launch DeskWarden from your Desktop shortcut or right-click the system tray icon → **Control Panel**.
-2. **Add Your Application** — Click **`＋ Add App`** and use either of the 2 easy methods:
-   - **Method 1 (Direct Browse):** Click **`＋ Add App`** → Browse and select any `.exe` file or Windows shortcut (`.lnk`).
-   - **Method 2 (Windows Search / Copy Path):** Search the app in Windows Start Menu → Right-click → **Open file location** → Right-click the shortcut/exe → Click **Copy as path** → Click **`＋ Add App`** in DeskWarden, paste (**Ctrl+V**) into the File name box, and click **Open**.
-3. **Choose Lock Mode** — Select your preferred protection level:
+2. **Add Your Application** — Click **`＋ Add App`** and choose your preferred method:
+   - **1-Click App Picker (Fastest):** Browse categorized tabs (**Installed**, **System Tools**, **Running**, **All**) or search by name, then click **`＋ Lock`** next to any app.
+   - **Manual File Selection:** Click **`📁 Browse File Manually...`** at the bottom of the picker to select any custom `.exe` file or Windows shortcut (`.lnk`).
+3. **Choose Lock Mode & Settings** — Select your preferred protection level:
    - **Ask Always** *(Recommended)*: Requires your master password every single time the app is opened.
    - **Session Once**: Requires password once per Windows login session.
    - **Always Block**: Keeps the app completely blocked from opening.
+   - **Safe Guard (Per-App Toggle):** Can be turned on or off for each app individually. Locks screen access with a password, but lets background tasks (like downloads or rendering) continue running uninterrupted.
 4. **Done!** — From now on, whenever that application is launched, DeskWarden immediately enforces the lock and presents the secure lock screen.
 
 ---
 
 ## 🗑️ Uninstallation
 
-1. Right-click `uninstall_deskwarden.bat` → **Run as administrator**
-2. Follow the steps — optionally keep or delete your settings
+DeskWarden integrates cleanly with Windows uninstallation:
 
----
-
-## 📁 File Locations
-
-| File | Location |
-|------|----------|
-| Settings | `%APPDATA%\DeskWarden\config.json` |
-| Security Log | `%APPDATA%\DeskWarden\security_log.json` |
-| Diagnostic Log | `%APPDATA%\DeskWarden\diagnostic_log.txt` |
-| Crash Log | `%APPDATA%\DeskWarden\crash_log.txt` |
+1. Open **Windows Settings** → **Apps** → **Installed Apps** (or Windows Control Panel → **Programs and Features**).
+2. Locate **DeskWarden** and click **Uninstall** (or select **Uninstall DeskWarden** from the Start Menu).
+3. The uninstaller removes all application files and optionally lets you choose whether to keep or remove your saved settings and security logs.
 
 ---
 
 ## 🔧 Requirements
 
 - Windows 10 or 11 (64-bit)
-- Python 3.10+ runtime — automatically installed by the installer if required
-
----
-
-## ℹ️ About the Project
-
-DeskWarden is an independent open-source project, created and maintained by Tahasinur Rahman Muntasir. It is developed as its own product and brand, and does not operate under any company.
+- Standalone executable — no Python installation or additional prerequisites needed
 
 ---
 
 ## 📄 License
 
-This project is licensed under the MIT License.
-You are free to use, modify, and distribute this
- software.
-Attribution to the original author must be preserved in all copies.
+DeskWarden is licensed under a **Proprietary License — All Rights Reserved**.  
+Copyright © 2026 Tahasinur Rahman Muntasir.
+
+- ✅ **Allowed:** Source code inspection, GitHub forking, and security auditing.
+- 🚫 **Restrictions:** Rebranding, unauthorized redistribution, commercial use, derivative works, and reverse engineering are strictly prohibited.
+
+For complete terms, see the [LICENSE](LICENSE) file.
 
 > Built with ❤️ by [Tahasinur Rahman Muntasir](https://github.com/muntasir018)
