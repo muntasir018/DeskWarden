@@ -1,11 +1,42 @@
+<div align="center">
+
 # 🛡️ DeskWarden — Advanced Application Locker for Windows
 
-![DeskWarden Logo](https://github.com/user-attachments/assets/db1db07c-080c-440a-acd7-feea60f4e218)
+<img src="https://github.com/user-attachments/assets/db1db07c-080c-440a-acd7-feea60f4e218" alt="DeskWarden Logo" width="380">
 
-> Copyright © 2026 Tahasinur Rahman Muntasir. [Proprietary License — All Rights Reserved](LICENSE).
+<br>
 
-> **Your PC. Your rules.**
-> Lock any app or software with a password — just like your phone, but for Windows.
+<p>
+  <strong>Your PC. Your rules.</strong><br>
+  Lock any app or software with a password — just like your phone, but for Windows.
+</p>
+
+<p align="center">
+  <a href="https://github.com/muntasir018/DeskWarden/releases/latest"><img src="https://img.shields.io/github/v/release/muntasir018/DeskWarden?color=brightgreen&label=Version&logo=github" alt="Latest Version"></a>
+  <a href="https://github.com/muntasir018/DeskWarden/releases"><img src="https://img.shields.io/github/downloads/muntasir018/DeskWarden/total?color=blue&label=Total%20Downloads&logo=github" alt="Total Downloads"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Proprietary-blue.svg" alt="License"></a>
+  <a href="https://deskwarden.netlify.app/"><img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Platform"></a>
+</p>
+
+<div>
+  <a href="https://github.com/muntasir018/DeskWarden/releases/latest" target="_blank">
+    <img src="https://github.com/user-attachments/assets/7b38c37e-fd64-4b9a-91a3-0a7756373fe7" alt="Download DeskWarden v1.4.0" width="340">
+  </a>
+</div>
+
+<div style="margin-top: 10px;">
+  <a href="https://sponsor-devmuntasir.netlify.app" target="_blank">
+    <img src="https://github.com/user-attachments/assets/26684922-48f6-4b7c-8c2f-9822ca5e269e" alt="Donate / Sponsor" width="165">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://deskwarden.netlify.app/" target="_blank">
+    <img src="https://github.com/user-attachments/assets/4e62d243-613e-4c47-8854-8bb58d3a09d8" alt="Official Website" width="165">
+  </a>
+</div>
+
+</div>
+
+---
 
 DeskWarden is an advanced Windows application locker that runs silently in the background and enforces access control whenever a protected application is launched, helping prevent unauthorized access before the application can begin normal use.
 
