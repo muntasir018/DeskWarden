@@ -1,21 +1,106 @@
-MIT License
+Proprietary License — All Rights Reserved
 
-Copyright (c) 2026 Tahasinur Rahman Muntasir
+Copyright (c) 2026 Tahasinur Rahman Muntasir. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This software is proprietary and source-available.
+Access to the source code is granted solely for transparency and security auditing purposes.
+No open-source rights are granted under this License.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+==============================================================================
+SUMMARY OF TERMS
+==============================================================================
+Allowed:
+  ✓ View, inspect, and read the source code
+  ✓ Fork on GitHub through GitHub's official fork mechanism
+  ✓ Conduct security auditing
+  ✓ Verify software transparency
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+Not Allowed:
+  ✗ Rebrand, rename, or alter author identity
+  ✗ External redistribution or republishing
+  ✗ Commercial, paid, or monetized use
+  ✗ Redistribution of modified forks
+  ✗ Derivative software projects
+  ✗ Rebranded versions
+  ✗ Reverse engineering or decompiling official releases
+==============================================================================
+
+==============================================================================
+1. GRANT OF RIGHTS (GITHUB FORKING & INSPECTION)
+==============================================================================
+Subject to the terms and restrictions of this License, permission is hereby granted
+to any individual viewing or accessing this public repository on GitHub to:
+
+  a) View, read, and inspect the source code for transparency
+     and security auditing purposes.
+  b) Fork this repository on GitHub in accordance with GitHub's standard Terms
+     of Service, and maintain such personal forks directly on GitHub.
+  c) Submit issues, suggestions, and pull requests to this upstream repository
+     for consideration by the Author.
+
+Notice on Forking: Forking this repository on GitHub does not grant, convey, or
+imply any ownership, trademark rights, or broader redistribution permissions.
+Any fork must retain this original License notice and all original copyright
+attributions in their entirety. No license is granted to compile, distribute,
+publish, or deploy modified versions of the Software.
+
+==============================================================================
+2. RESTRICTIONS AND PROHIBITIONS
+==============================================================================
+Except as expressly permitted in Section 1, the following actions are strictly
+prohibited without prior explicit written authorization from the Author:
+
+  a) NO REBRANDING OR IDENTITY ALTERATION:
+     You may not rename the software, modify branding, logos, or author credits,
+     nor publish, distribute, or present this software or derivative works under
+     your own or any third-party name or identity.
+
+  b) NO UNAUTHORIZED REDISTRIBUTION:
+     You may not copy, mirror, package, publish, or distribute the source code,
+     modified versions, or compiled binaries/installers of this software to
+     external platforms, websites, or third parties outside your personal GitHub fork.
+     Redistribution is prohibited except for GitHub-hosted forks created through
+     GitHub's official fork mechanism.
+
+  c) NO COMMERCIAL OR MONETIZED USE:
+     You may not sell, monetize, sublicense, bundle, or incorporate this software,
+     its source code, or any portion thereof into any commercial, paid, or
+     for-profit product or service.
+
+  d) NO DERIVATIVE WORKS:
+     You may not create derivative works based on this software, whether
+     modified, adapted, translated, merged, transformed, or partially
+     incorporated into another software project.
+
+  e) NO REVERSE ENGINEERING OF BINARIES:
+     You may not decompile, disassemble, reverse engineer, or otherwise attempt
+     to reconstruct source code from official compiled releases except where
+     such restriction is prohibited by applicable law.
+
+==============================================================================
+3. INTELLECTUAL PROPERTY & OWNERSHIP
+==============================================================================
+All title, copyrights, and intellectual property rights in and to this Software
+and its original source code remain the exclusive property of Tahasinur Rahman
+Muntasir. Third-party libraries utilized by this project remain governed by
+their respective independent licenses.
+
+==============================================================================
+4. TRADEMARKS
+==============================================================================
+DeskWarden, its logos, product names, and branding elements are trademarks
+of Tahasinur Rahman Muntasir.
+
+No permission is granted to use, copy, or redistribute these trademarks,
+or use them in connection with any unauthorized distribution or derivative project.
+
+==============================================================================
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+==============================================================================
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
