@@ -18,21 +18,13 @@
   <a href="https://deskwarden.netlify.app/"><img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Platform"></a>
 </p>
 
-<div>
-  <a href="https://github.com/muntasir018/DeskWarden/releases/latest" target="_blank">
-    <img src="https://github.com/user-attachments/assets/7b38c37e-fd64-4b9a-91a3-0a7756373fe7" alt="Download DeskWarden v1.4.0" width="340">
-  </a>
-</div>
+<p align="center">
+  <a href="https://github.com/muntasir018/DeskWarden/releases/latest" target="_blank"><img src="https://github.com/user-attachments/assets/7b38c37e-fd64-4b9a-91a3-0a7756373fe7" alt="Download DeskWarden v1.4.0" width="340"></a>
+</p>
 
-<div style="margin-top: 10px;">
-  <a href="https://sponsor-devmuntasir.netlify.app" target="_blank">
-    <img src="https://github.com/user-attachments/assets/26684922-48f6-4b7c-8c2f-9822ca5e269e" alt="Donate / Sponsor" width="165">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://deskwarden.netlify.app/" target="_blank">
-    <img src="https://github.com/user-attachments/assets/4e62d243-613e-4c47-8854-8bb58d3a09d8" alt="Official Website" width="165">
-  </a>
-</div>
+<p align="center">
+  <a href="https://sponsor-devmuntasir.netlify.app" target="_blank"><img src="https://github.com/user-attachments/assets/26684922-48f6-4b7c-8c2f-9822ca5e269e" alt="Donate / Sponsor" width="165"></a>&nbsp;&nbsp;<a href="https://deskwarden.netlify.app/" target="_blank"><img src="https://github.com/user-attachments/assets/4e62d243-613e-4c47-8854-8bb58d3a09d8" alt="Official Website" width="165"></a>
+</p>
 
 </div>
 
