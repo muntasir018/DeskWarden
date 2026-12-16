@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/muntasir018/DeskWarden/releases/latest" target="_blank"><img src="https://github.com/user-attachments/assets/7b38c37e-fd64-4b9a-91a3-0a7756373fe7" alt="Download DeskWarden v1.4.0" width="340"></a>
+  <a href="https://github.com/muntasir018/DeskWarden/releases/latest" target="_blank"><img src="https://github.com/user-attachments/assets/e128846e-67f8-4d50-b92b-f79049e76ae5" alt="Download DeskWarden v1.4.1" width="340"></a>
 </p>
 
 <p align="center">
@@ -56,7 +56,7 @@ This is what security software should look like.
 ## 📸 Interface Preview
 
 ### Control Panel
-![Control Panel](https://github.com/user-attachments/assets/b95e35d0-9a7e-4145-9d93-d6114c8c75fa)
+![Control Panel](https://github.com/user-attachments/assets/9c065e45-5fc1-408d-a0aa-ab91adbed138)
 
 ### 1-Click App Picker
 ![1-Click App Picker](https://github.com/user-attachments/assets/0e655a01-ee7a-4dd8-88cb-9160d22a1409)
@@ -123,7 +123,7 @@ Multiple protection layers designed to resist unauthorized access, process termi
 
 > **100% Standalone.** No Python installation or technical knowledge required.
 
-1. Download **`DeskWarden-Setup-v1.4.0.exe`** from [Releases](https://github.com/muntasir018/DeskWarden/releases).
+1. Download **`DeskWarden-Setup-v1.4.1.exe`** from [Releases](https://github.com/muntasir018/DeskWarden/releases).
 2. Double-click the installer and complete the setup wizard.
 3. DeskWarden is installed securely to your system with Start Menu shortcuts, automatic startup, and full uninstaller registration in Windows Settings.
 
